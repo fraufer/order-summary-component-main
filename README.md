@@ -4,8 +4,8 @@
 
 ## Ссылки
 
-- Демо проекта (Live Site): [Посмотреть проект](https://product-preview-card-component-ten-flame.vercel.app)
-- Исходный код (Repository): [GitHub репозиторий](https://github.com/fraufer/product-preview-card-component/)
+- Демо проекта (Live Site): [Посмотреть проект](https://order-summary-component-main-tawny-nu.vercel.app/)
+- Исходный код (Repository): [GitHub репозиторий](https://github.com/fraufer/order-summary-component-main)
 
 ## Чему я научился в этом проекте:
 
